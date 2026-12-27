@@ -9,3 +9,6 @@ __pycache__/
 staticfiles/
 media/
 .DS_Store
+
+*.py[cod]
+.pytest_cache/

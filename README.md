@@ -1,5 +1,9 @@
 # S3 Cost Doctor
 
+<!-- madmallard-badges:start -->
+[![standards](https://github.com/drakeg/s3-cost-doctor/actions/workflows/standards.yml/badge.svg)](https://github.com/drakeg/s3-cost-doctor/actions/workflows/standards.yml) [![License](https://img.shields.io/github/license/drakeg/s3-cost-doctor)](https://github.com/drakeg/s3-cost-doctor/blob/HEAD/LICENSE) [![Issues](https://img.shields.io/github/issues/drakeg/s3-cost-doctor)](https://github.com/drakeg/s3-cost-doctor/issues) [![Pull requests](https://img.shields.io/github/issues-pr/drakeg/s3-cost-doctor)](https://github.com/drakeg/s3-cost-doctor/pulls)
+<!-- madmallard-badges:end -->
+
 Open-source, advisory AWS S3 storage cost analysis for small businesses and managed service providers. It reads files you export yourself and never needs AWS credentials for the demo. It does not create AWS resources, change lifecycle rules, enable paid Storage Lens, or delete objects.
 
 **Status:** analysis engine and import validation implemented (Sprint 1–2 core). The web application (Sprint 0 accounts, roles, branding), dashboard/reports (Sprint 3) and optional Boto3 collector (Sprint 4) are **not yet built**. See [SPRINTS.md](SPRINTS.md) and [BACKLOG.md](BACKLOG.md).
