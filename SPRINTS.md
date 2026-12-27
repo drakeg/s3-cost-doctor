@@ -72,7 +72,7 @@ Sprints run sequentially. Each sprint records goal, deliverables, acceptance and
 **Goal:** Optional live collection and documented deployment.
 
 **Deliverables**
-- Boto3 read-only collector, disabled by default, using temporary credentials or an explicitly authorized read-only role. Only list/describe/get calls; no write permissions required or requested.
+- Boto3 read-only collector, disabled by default, using temporary credentials or an explicitly authorized read-only role. Only list/get/head calls (S3 has no describe API); no write permissions required or requested.
 - Credentials never persisted or logged.
 - Deployment docs for local PostgreSQL, Neon and Supabase; verified Vercel entry point.
 

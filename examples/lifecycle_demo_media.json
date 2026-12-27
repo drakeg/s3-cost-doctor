@@ -1,0 +1,10 @@
+{
+  "Rules": [
+    {
+      "ID": "expire-tmp-prefix",
+      "Status": "Enabled",
+      "Filter": { "Prefix": "tmp/" },
+      "Expiration": { "Days": 7 }
+    }
+  ]
+}

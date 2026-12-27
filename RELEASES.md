@@ -6,7 +6,8 @@ No release is created merely because a PR merged. A release requires: accepted a
 
 ## Unreleased
 
-- Repository bootstrap: license, agent/contributing/security/sprint/backlog/release documentation (no application code yet).
+- Repository bootstrap: license, agent/contributing/security/sprint/backlog/release documentation.
+- Analysis engine (task branch, not pushed): Storage Lens CSV and lifecycle JSON import with validation, four advisory checks with overlap-safe totals, credential-free CLI demo, 28 unit tests.
 
 ## Planned
 
