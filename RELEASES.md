@@ -1,9 +1,16 @@
 # Releases and versioning
 
-Use Semantic Versioning: MAJOR for incompatible interfaces or adoption behavior; MINOR for backward-compatible new features and detectors; PATCH for backward-compatible fixes and documentation corrections where a release is justified.
+Semantic Versioning: MAJOR for incompatible changes (including database migrations that cannot be rolled back), MINOR for backward-compatible features, PATCH for fixes. Pre-1.0 releases use `v0.x.y`.
 
-Initial stable `v1.0.0` requires maintainer acceptance of the CLI contract, validated CI, and documented adoption behavior. Prior to stability use `v0.x.y` if releases are needed. No release is created simply because a PR merged; publish when a meaningful, tested change is ready for consumers.
+No release is created merely because a PR merged. A release requires: accepted and tested sprint acceptance criteria, green tests, no exposed secrets, verified README claims and licenses, migration/rollback notes, and operator backup/restore instructions.
 
-**Release checklist:** reviewed changes, green required tests, no exposed secrets, verified README badges, updated roadmap/backlog, release notes with migration/compatibility guidance, and signed-off version/tag selection. Publish a GitHub release tied to the version tag. Reverts and security fixes may justify an expedited PATCH. Breaking behavior must state migration steps and target the next MAJOR version.
+## Unreleased
 
-Prefer Conventional Commits to clarify changes, but manually verify impact before choosing a release version; no workflow assumes commit prefixes are sufficient evidence of compatibility.
+- Repository bootstrap: license, agent/contributing/security/sprint/backlog/release documentation.
+- Analysis engine (task branch, not pushed): Storage Lens CSV and lifecycle JSON import with validation, four advisory checks with overlap-safe totals, credential-free CLI demo, 28 unit tests.
+
+## Planned
+
+- `v0.1.0`: Sprint 0 and Sprint 1 (secure foundation, imports, validation).
+- `v0.2.0`: Sprint 2 and Sprint 3 (four checks, dashboard, reports).
+- `v0.3.0`: Sprint 4 (optional read-only Boto3 collector, deployment verification).

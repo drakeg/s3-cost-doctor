@@ -1,7 +1,5 @@
-# Security policy
+# Security
 
-Please **do not** submit credentials, sensitive data, or working exploits in public issues. Privately contact the repository owner through GitHub's private vulnerability reporting facility if enabled; otherwise contact the maintainer privately through a mutually agreed channel before sharing details.
+Report suspected vulnerabilities privately rather than in a public issue: use GitHub's private vulnerability reporting for this repository (Security tab, "Report a vulnerability"), or contact the repository owner @drakeg through a private GitHub message. Maintainers should enable private vulnerability reporting before the first release. Do not include AWS credentials, customer bucket data or database contents in reports.
 
-Automation defaults to read-only operations. Do not add broad personal access tokens to workflows. Fork PRs should run with read-only permissions, avoid untrusted script execution with write credentials, and never receive production secrets. Review dependency and action changes before upgrading. Report impact, affected versions and safe reproduction steps privately.
-
-Supported versions: until a first stable release is published, work is supported on the current default branch only; after release, maintainers will state supported release lines here.
+The application must never store AWS secret keys in the database, log credentials, or ship default administrator credentials. The optional collector (Sprint 4) is read-only and disabled by default.

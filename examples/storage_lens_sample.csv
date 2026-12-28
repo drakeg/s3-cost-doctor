@@ -1,0 +1,7 @@
+metric_name,bucket_name,storage_class,aws_region,metric_value,unit
+StorageBytes,demo-media,STANDARD,us-east-1,536870912000,BYTES
+StorageBytes,demo-media,GLACIER,us-east-1,107374182400,BYTES
+IncompleteMultipartUploadStorageBytes,demo-media,STANDARD,us-east-1,21474836480,BYTES
+NonCurrentVersionStorageBytes,demo-media,STANDARD,us-east-1,53687091200,BYTES
+StorageBytes,demo-backups,STANDARD_IA,us-west-2,21474836480,BYTES
+NonCurrentVersionStorageBytes,demo-backups,STANDARD_IA,us-west-2,0,BYTES
